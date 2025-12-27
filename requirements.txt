@@ -1,0 +1,6 @@
+speechrecognition
+pyttsx3
+transformers
+torch
+pillow
+pyaudio
