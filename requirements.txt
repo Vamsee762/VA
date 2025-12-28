@@ -5,3 +5,4 @@ torch
 pillow
 pyaudio
 dateparser
+psycopg2-binary

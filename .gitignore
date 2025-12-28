@@ -7,7 +7,7 @@ __pycache__/
 *.pyc
 *.pyo
 
-# HuggingFace cache (optional but recommended)
+# HuggingFace cache 
 .cache/
 **/.cache/
 
@@ -18,4 +18,6 @@ Thumbs.db
 # IDE files
 .vscode/
 .idea/
+
+.env
 
